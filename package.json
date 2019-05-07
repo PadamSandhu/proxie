@@ -1,0 +1,38 @@
+{
+  "name": "proxie",
+  "version": "1.0.0",
+  "description": "Configurable HTTP reverse proxy and route-forwarding gateway built on Hapi and h2o2.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:dev": "nodemon index.js",
+    "test": "node test/proxy.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PadamSandhu/proxie.git"
+  },
+  "keywords": [
+    "hapi",
+    "h2o2",
+    "reverse-proxy",
+    "http-proxy",
+    "gateway"
+  ],
+  "author": "Padam Sandhu <sandhp7@gmail.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/PadamSandhu/proxie/issues"
+  },
+  "homepage": "https://github.com/PadamSandhu/proxie#readme",
+  "engines": {
+    "node": ">=10.15.0"
+  },
+  "dependencies": {
+    "@hapi/h2o2": "^8.3.0",
+    "@hapi/hapi": "^18.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^1.19.0"
+  }
+}
